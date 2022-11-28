@@ -6,7 +6,6 @@ A seguir apresentaremos todas as entidades que envolvem o projeto e seus atribut
 
 **Entidade**: Store - Loja
 
-***
 
 **Atributos**: Id, Localization, Brand e Type.
 **Respectivamente correspondem**:
@@ -19,7 +18,6 @@ A seguir apresentaremos todas as entidades que envolvem o projeto e seus atribut
 
 **Entidade**: Lavatory - Lavatório
 
-***
 
 **Atributos**: Id, Localization, NumberOfBooths, Mirror e ToiletPaper.
 **Respectivamente correspondem**:
