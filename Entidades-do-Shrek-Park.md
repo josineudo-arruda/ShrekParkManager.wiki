@@ -5,7 +5,6 @@ A seguir apresentaremos todas as entidades que envolvem o projeto e seus atribut
 ***
 
 **Entidade**: Store - Loja
-
 <br>
 **Atributos**: Id, Localization, Brand e Type. <br>
 **Respectivamente correspondem**:
