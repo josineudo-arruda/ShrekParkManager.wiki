@@ -6,8 +6,8 @@ A seguir apresentaremos todas as entidades que envolvem o projeto e seus atribut
 
 **Entidade**: Store - Loja
 
-
-**Atributos**: Id, Localization, Brand e Type.
+<br>
+**Atributos**: Id, Localization, Brand e Type. <br>
 **Respectivamente correspondem**:
 * identificação do banheiro/lavatórios disponíveis do parque
 * localização do mapa do parque o qual se encontra a entidade
