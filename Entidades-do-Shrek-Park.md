@@ -3,6 +3,9 @@
 A seguir apresentaremos todas as entidades que envolvem o projeto e seus atributos
 
 **Entidade**: Store - Loja
+
+***
+
 **Atributos**: Id, Localization, Brand e Type.
 **Respectivamente correspondem**:
 * identificação do banheiro/lavatórios disponíveis do parque
@@ -11,6 +14,9 @@ A seguir apresentaremos todas as entidades que envolvem o projeto e seus atribut
 * tipo de comercialização, loja ou kiosque
 
 **Entidade**: Lavatory - Lavatório
+
+***
+
 **Atributos**: Id, Localization, NumberOfBooths, Mirror e ToiletPaper.
 **Respectivamente correspondem**:
 * identificação do banheiro/lavatórios disponíveis do parque
