@@ -2,6 +2,8 @@
 
 A seguir apresentaremos todas as entidades que envolvem o projeto e seus atributos
 
+***
+
 **Entidade**: Store - Loja
 
 ***
@@ -12,6 +14,8 @@ A seguir apresentaremos todas as entidades que envolvem o projeto e seus atribut
 * localização do mapa do parque o qual se encontra a entidade
 * marca da loja 
 * tipo de comercialização, loja ou kiosque
+
+***
 
 **Entidade**: Lavatory - Lavatório
 
