@@ -16,9 +16,8 @@ A seguir apresentaremos todas as entidades que envolvem o projeto e seus atribut
 ***
 
 **Entidade**: Lavatory - Lavatório
-
-
-**Atributos**: Id, Localization, NumberOfBooths, Mirror e ToiletPaper.
+<br>
+**Atributos**: Id, Localization, NumberOfBooths, Mirror e ToiletPaper.<br>
 **Respectivamente correspondem**:
 * identificação do banheiro/lavatórios disponíveis do parque
 * localização do mapa do parque o qual se encontra a entidade
